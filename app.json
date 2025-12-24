@@ -1,0 +1,5 @@
+{
+  "name": "llm-finetuning",
+  "displayName": "LLM Finetuning",
+  "description": "A project for fine-tuning large language models."
+}
